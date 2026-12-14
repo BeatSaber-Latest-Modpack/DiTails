@@ -22,7 +22,7 @@ namespace DiTails
         {
             _siraLog = siraLog;
             _platform = platform;
-            _beatSaver = new BeatSaver("DiTails", Version.Parse(metadataBinder.Value.HVersion.ToString()));
+            _beatSaver = new BeatSaver("DiTails", new Version((int)metadataBinder.Value.HVersion.Major, (int)metadataBinder.Value.HVersion.Minor, (int)metadataBinder.Value.HVersion.Patch));
         }
 
         public void LateDispose()
