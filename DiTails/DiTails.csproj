@@ -102,10 +102,6 @@
 		  <Private>False</Private>
 		  <HintPath>$(BeatSaberDir)\Plugins\SongCore.dll</HintPath>
 		</Reference>
-		<Reference Include="Steamworks.NET">
-		  <Private>False</Private>
-		  <HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\Steamworks.NET.dll</HintPath>
-		</Reference>
 		<Reference Include="Unity.TextMeshPro">
 		  <Private>False</Private>
 		  <HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\Unity.TextMeshPro.dll</HintPath>
